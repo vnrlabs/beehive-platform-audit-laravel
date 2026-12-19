@@ -1,0 +1,30 @@
+{
+    "name": "vnrlabs/platform-audit-laravel",
+    "description": "Opt-in Laravel entity change auditing for Beehive.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "illuminate/database": "^13.0",
+        "illuminate/support": "^13.0",
+        "php": "~8.5.0",
+        "vnrlabs/platform-contracts": "^1.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.5.12"
+    },
+    "autoload": {
+        "psr-4": {
+            "VnrLabs\\Beehive\\PlatformAuditLaravel\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "sh tests/install-host.sh"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "VnrLabs\\Beehive\\PlatformAuditLaravel\\AuditLaravelServiceProvider"
+            ]
+        }
+    }
+}
