@@ -2,7 +2,7 @@
 
 Install `vnrlabs/platform-audit-laravel` in a Laravel 13 host on PHP 8.5. The package uses the shared Platform Contracts and Eloquent. The host supplies its own `AuditRecorder`. Installation adds no migrations, observers, or recorder bindings.
 
-Run `composer validate --strict --no-check-lock` and `composer --working-dir=tests/ci test` from this package directory. The test command installs a clean Laravel host with development-only PHPUnit.
+Run `composer validate --strict --no-check-lock` and `composer test` from this package directory. The test command installs a clean Laravel host with development-only PHPUnit.
 
 ## Audit a selected operation
 
@@ -22,4 +22,4 @@ For retried commands, check or claim a domain idempotency key before running the
 
 ## Standalone CI
 
-Run `composer --working-dir=tests/ci test` with PHP 8.5, Git and Composer. The test fixture fetches the pinned standalone dependencies into a temporary directory. Development aliases exist only in the clean consumer fixture. See [migration provenance](MIGRATION_PROVENANCE.md) for the original source revision.
+Run `composer test` with PHP 8.5 and Composer. The fixture installs Audit Laravel from the checkout and resolves Platform Contracts from public Packagist. See [migration provenance](MIGRATION_PROVENANCE.md) for the original source revision.
